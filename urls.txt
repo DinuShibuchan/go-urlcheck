@@ -1,0 +1,5 @@
+https://go.dev
+https://pkg.go.dev
+https://example.invalid
+http://localhost:9000/slow
+https://gobyexample.com
